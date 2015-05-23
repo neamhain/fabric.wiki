@@ -1,5 +1,3 @@
-## Navigation
-
 - [`Array.cast : Array`](Array.cast) - make array from array-like something
 - [`Array.merge : Array`](Array.merge) - merge both arrays with comparison of values
 - [`Array.range : Array`](Array.range) - make array from provided range
