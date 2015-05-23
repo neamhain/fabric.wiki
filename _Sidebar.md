@@ -1,4 +1,4 @@
-### Global navigation
+## Global navigation
 
 ##### [Essential components](Essential components)
 
