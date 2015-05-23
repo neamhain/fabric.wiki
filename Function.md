@@ -1,3 +1,3 @@
 ## Navigation
 
-- [`Function.overload`](Function.overload) - provides function overloading
+- [`Function.overload : Function`](Function.overload) - provides function overloading
