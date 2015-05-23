@@ -1,4 +1,4 @@
-## Navigation
+## Global navigation
 
 - Essential components
 - Extension of standard built-in objects
