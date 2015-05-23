@@ -2,7 +2,7 @@ This wiki is **documentation** of fabric - a JavaScript library for extending st
 
 ## Navigation
 
-- Essential components
+- [Essential components](Essential components)
 - Extension of standard built-in objects
     - [Function](Function)
     - [Object](Object)
